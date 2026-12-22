@@ -7,6 +7,7 @@ Welcome to my ICT Lab Portfolio! This repository organizes all of my completed l
 * **Name:** Farhan Ahmad
 * **Roll Number:** 2026-CE-38
 * **Course:** Information and Communication Technology (ICT) Lab
+* **Teacher:** Ma'am Aqsa Illyas
 
 ## Folder Contents
 * **MS_Word:** `Lab_Task_1` — Banner and bio data
